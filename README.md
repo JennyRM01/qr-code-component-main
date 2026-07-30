@@ -24,5 +24,5 @@ This is my solution to the QR Code Component challenge from Frontend Mentor.
 
 ## Author
 
-- Frontend Mentor: Your Frontend Mentor profile link
-- GitHub: Your GitHub profile link
+- Frontend Mentor: https://www.frontendmentor.io/profile/JennyRM01
+- GitHub: https://github.com/JennyRM01
